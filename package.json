@@ -1,0 +1,15 @@
+{
+  "name": "tidlywiki",
+  "version": "1.0.0",
+  "description": "A version-controlled TiddlyWiki",
+  "scripts": {
+    "start": "tiddlywiki wiki --listen host=127.0.0.1"
+  },
+  "dependencies": {
+    "tiddlywiki": "5.4.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
